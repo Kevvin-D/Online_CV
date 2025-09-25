@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio — Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <a class="logo" href="index.html">MyPortfolio</a>
+      <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+      <ul id="primary-navigation" class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Hi — I'm Your Name</h1>
+      <p>Front-end developer who loves clean code and simple design.</p>
+      <p><a href="projects.html">See my projects →</a></p>
+    </section>
+
+    <section class="summary">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML / Semantic markup</li>
+        <li>CSS / Responsive layouts</li>
+        <li>JavaScript / Interactivity</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Your Name — <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script>
+    // Small script to toggle navigation on small screens
+    const btn = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('primary-navigation');
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
+
